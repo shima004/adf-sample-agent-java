@@ -45,7 +45,7 @@ public class SampleRoadDetector extends RoadDetector {
         "SampleRoadDetector.PathPlanning",
         "adf.impl.module.algorithm.DijkstraPathPlanning");
     this.clustering = moduleManager.getModule("SampleRoadDetector.Clustering",
-        "adf.impl.module.algorithm.KMeansClustring");
+        "sample_team.module.algorithm.SampleKMeansClustering");
     registerModule(this.clustering);
     registerModule(this.pathPlanning);
     this.result = null;

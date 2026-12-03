@@ -49,20 +49,20 @@ public class SampleSearch extends Search {
           "adf.impl.module.algorithm.DijkstraPathPlanning");
       this.clustering = moduleManager.getModule(
           "SampleSearch.Clustering.Ambulance",
-          "adf.impl.module.algorithm.KMeansClustering");
+          "sample_team.module.algorithm.SampleKMeansClustering");
     } else if (agentURN == FIRE_BRIGADE) {
       this.pathPlanning = moduleManager.getModule(
           "SampleSearch.PathPlanning.Fire",
           "adf.impl.module.algorithm.DijkstraPathPlanning");
       this.clustering = moduleManager.getModule("SampleSearch.Clustering.Fire",
-          "adf.impl.module.algorithm.KMeansClustering");
+          "sample_team.module.algorithm.SampleKMeansClustering");
     } else if (agentURN == POLICE_FORCE) {
       this.pathPlanning = moduleManager.getModule(
           "SampleSearch.PathPlanning.Police",
           "adf.impl.module.algorithm.DijkstraPathPlanning");
       this.clustering = moduleManager.getModule(
           "SampleSearch.Clustering.Police",
-          "adf.impl.module.algorithm.KMeansClustering");
+          "sample_team.module.algorithm.SampleKMeansClustering");
     }
     registerModule(this.clustering);
     registerModule(this.pathPlanning);
